@@ -10,5 +10,5 @@
 Ctrl + Shift + F8 opens settings. Ctrl + Shift + H toggles the compass by default. Requires natural gravity.</Description>
   <SourceDirectories><Directory>src</Directory></SourceDirectories>
   <Hidden>false</Hidden>
-  <Commit>b6aa42815408b24d9b29d9fb7b16c61276e2f573</Commit>
+  <Commit>9e8f49ff1186f630b8c3b2fda5201429ca9a5600</Commit>
 </PluginData>
