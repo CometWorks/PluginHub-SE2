@@ -7,7 +7,7 @@
     <!-- GitHub repository ID -->
     <RepoId>lwolf1965/LW-Auto-Miner</RepoId>
 
-    <!-- The commit of the release that PluginHub builds -->
+    <!-- The commit of the release that Pulsar Hub builds -->
     <Commit>75a2ac50f4707300d2880b2b3ba8092109406754</Commit>
 
     <FriendlyName>LW Auto Miner</FriendlyName>
