@@ -22,5 +22,5 @@ Source and help: https://github.com/overload111/SE2IndustrialOverload</Descripti
   <!-- the plugin reads both files from the folder of its DLL -->
   <Asset Name="blocks" Path="blocks.json" Placement="Bin" />
   <Asset Name="config" Path="config.json" Placement="Bin" />
-  <Commit>dc909321ab698caa8577ca8314ec3f5f3b3dcc4e</Commit>
+  <Commit>b2b5b76f54d449ed77afb61f08e0fe2cc73f3c56</Commit>
 </PluginData>
