@@ -23,5 +23,5 @@ Source and help: https://github.com/overload111/SE2IndustrialOverload</Descripti
   <Asset Name="blocks" Path="blocks.json" Placement="Bin" />
   <Asset Name="config" Path="config.json" Placement="Bin" />
   <!-- set by tools/publish.sh -->
-  <Commit>758dd0f4a93084741c7a8b8785dd79bd39e4489c</Commit>
+  <Commit>f21fb3d159dfc58bf2b74880ec8aa6431c7e5ac2</Commit>
 </PluginData>
