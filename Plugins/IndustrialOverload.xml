@@ -22,5 +22,5 @@ Source and help: https://github.com/overload111/SE2IndustrialOverload</Descripti
   <!-- both files land next to the DLL; config.json holds the defaults and is copied once to Pulsar's data folder -->
   <Asset Name="blocks" Path="blocks.json" Placement="Bin" />
   <Asset Name="config" Path="config.json" Placement="Bin" />
-  <Commit>a6d99464ecac3ceb2a4f1e4521f4b61622bf817c</Commit>
+  <Commit>2c96b6957fedf64b48f1515ce2046c2c9fa46be0</Commit>
 </PluginData>
