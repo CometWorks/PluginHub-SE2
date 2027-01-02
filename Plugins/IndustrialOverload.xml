@@ -19,8 +19,8 @@ Source and help: https://github.com/overload111/SE2IndustrialOverload</Descripti
     <Directory>GlobalUsings.cs</Directory>
     <Directory>SE2IOPlugin.cs</Directory>
   </SourceDirectories>
-  <!-- the plugin reads both files from the folder of its DLL -->
+  <!-- both files land next to the DLL; config.json holds the defaults and is copied once to Pulsar's data folder -->
   <Asset Name="blocks" Path="blocks.json" Placement="Bin" />
   <Asset Name="config" Path="config.json" Placement="Bin" />
-  <Commit>b2b5b76f54d449ed77afb61f08e0fe2cc73f3c56</Commit>
+  <Commit>a6d99464ecac3ceb2a4f1e4521f4b61622bf817c</Commit>
 </PluginData>
